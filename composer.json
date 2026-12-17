@@ -11,7 +11,7 @@
         "doctrine/doctrine-bundle": "^3.4.2",
         "doctrine/doctrine-migrations-bundle": "^4.0",
         "doctrine/orm": "^3.8",
-        "easycorp/easyadmin-bundle": "^5.10.2",
+        "easycorp/easyadmin-bundle": "^5.11.2",
         "liip/imagine-bundle": "^2.18.1",
         "nyholm/psr7": "^1.8",
         "phpdocumentor/reflection-docblock": "^6.0.3",
@@ -36,15 +36,15 @@
         "symfony/security-bundle": "8.1.*",
         "symfony/security-csrf": "8.1.*",
         "symfony/serializer": "8.1.*",
-        "symfony/stimulus-bundle": "^3.7",
+        "symfony/stimulus-bundle": "^3.9",
         "symfony/twig-bundle": "8.1.*",
-        "symfony/ux-icons": "^3.7",
-        "symfony/ux-live-component": "^3.7.2",
+        "symfony/ux-icons": "^3.9.1",
+        "symfony/ux-live-component": "^3.9.1",
         "symfony/var-dumper": "8.1.*",
         "symfony/webpack-encore-bundle": "^2.4.3",
         "symfony/yaml": "8.1.*",
-        "twig/extra-bundle": "^2.12|^3.29",
-        "twig/twig": "^2.12|^3.30"
+        "twig/extra-bundle": "^2.12|^3.31",
+        "twig/twig": "^2.12|^3.31.1"
     },
     "config": {
         "allow-plugins": {
