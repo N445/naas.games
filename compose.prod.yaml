@@ -90,7 +90,10 @@ services:
 
   database:
     container_name: ${STACK_NAME:-naas-games}_database
-    image: mariadb:10.11
+    # MariaDB 12.3, image construite sur le NAS (docker_global/mariadb, CVE-2025-68121) : jamais téléchargée.
+    # Ne jamais redescendre de version : les données sont au format 12.3.
+    image: mariadb-gosufix:lts
+    pull_policy: never
     restart: unless-stopped
     environment:
       MARIADB_DATABASE: ${DB_NAME:-app}
