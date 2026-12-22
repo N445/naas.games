@@ -43,8 +43,8 @@
         "symfony/var-dumper": "8.1.*",
         "symfony/webpack-encore-bundle": "^2.4.3",
         "symfony/yaml": "8.1.*",
-        "twig/extra-bundle": "^2.12|^3.31",
-        "twig/twig": "^2.12|^3.31.1"
+        "twig/extra-bundle": "^2.12|^3.32",
+        "twig/twig": "^2.12|^3.32.1"
     },
     "config": {
         "allow-plugins": {
